@@ -1,0 +1,16 @@
+{
+  "url": "zillow.com/homes/apartment-communities",
+  "final_url": "https://www.zillow.com/homes/apartment-communities",
+  "status": "blocked_http",
+  "failure_reason": "HTTP 403 access restriction",
+  "cache_status": "miss_fetched",
+  "robots_status": "allowed",
+  "http_status": 403,
+  "content_type": "",
+  "title": "",
+  "meta_description": "",
+  "headings": [],
+  "text_excerpt": "",
+  "word_count": 0,
+  "fetched_at": "2026-12-24T18:01:03+00:00"
+}

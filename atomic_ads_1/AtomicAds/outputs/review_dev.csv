@@ -1,0 +1,71 @@
+split,source_log,url,sampled_count,stratum,model_score,predicted_band,needs_review,human_label,evidence_source,explanation
+dev,match_log,realtor.com/realestateandhomes-search/florida,63,match_realtor_listings,90,relevant,False,relevant,url_only,US state homes-for-sale search on Realtor
+dev,match_log,realtor.com/realestateandhomes-search/bainbridge-island_wa,16,match_realtor_listings,90,relevant,False,relevant,url_only,US city homes-for-sale search on Realtor
+dev,match_log,realtor.com/realestateandhomes-search/near-me,79,match_realtor_listings,90,relevant,False,relevant,url_only,US homes-for-sale search on Realtor
+dev,match_log,realtor.com/realestateandhomes-search/cottontown_tn,14,match_realtor_listings,90,relevant,False,relevant,url_only,US city homes-for-sale search on Realtor
+dev,match_log,realtor.com/realestateforsale,99,match_realtor_listings,92,relevant,False,relevant,url_only,US real estate for-sale landing page on Realtor
+dev,match_log,realtor.com/realestateandhomes-search/hamblen-county_tn,12,match_realtor_listings,90,relevant,False,relevant,url_only,US county homes-for-sale search on Realtor
+dev,match_log,realtor.com/international/cr,50,match_realtor_noncore,8,irrelevant,False,irrelevant,url_only,Non-US Costa Rica listings on Realtor international
+dev,match_log,realtor.com/international/do/punta-cana-la-altagracia-province,12,match_realtor_noncore,8,irrelevant,False,irrelevant,url_only,Non-US Dominican Republic listings on Realtor international
+dev,match_log,realtor.com/apartments/near-me/type-apartments/beds-1,50,match_realtor_noncore,8,irrelevant,False,irrelevant,url_only,Rental-only apartment search on Realtor
+dev,match_log,realtor.com/apartments/near-me/type-apartments,88,match_realtor_noncore,8,irrelevant,False,irrelevant,url_only,Rental-only apartment search on Realtor
+dev,match_log,realtor.com,31,match_realtor_noncore,58,uncertain,True,uncertain,url_only,"Bare realtor.com root mixes sales, rentals, news, and international"
+dev,match_log,rightmove.co.uk/commercial-property-to-let/find.html,19,match_cctld_or_ambiguous,12,irrelevant,False,irrelevant,url_only,UK commercial rental listings on Rightmove
+dev,match_log,realtor.ca/bc/vancouver/real-estate,13,match_cctld_or_ambiguous,57,uncertain,True,irrelevant,url_only,Canadian city real-estate listings on realtor.ca
+dev,match_log,nypost.com/2026/11/04/real-estate/lennar-buyers-say-their-homes-are-splitting-in-half-and-filled-with-mold,16,match_cctld_or_ambiguous,56,uncertain,True,relevant,url_only,US homebuilder (Lennar) buyer-quality news directly relevant to buyers
+dev,match_log,nypost.com/2026/11/09/real-estate/inside-jensen-huangs-38m-san-francisco-mansion,118,match_cctld_or_ambiguous,74,relevant,False,irrelevant,url_only,"Billionaire ultra-luxury mansion story, not 6-18 month buyer content"
+dev,match_log,remax.ca/ns,13,match_cctld_or_ambiguous,50,uncertain,True,uncertain,url_only,remax.ca/ns has Canadian ccTLD but minimal path detail
+dev,match_log,housebeautiful.com/design-inspiration/a41613197/types-of-interior-design-styles,89,match_relevant_non_realtor,74,relevant,False,relevant,url_only,Interior design styles guide
+dev,match_log,homesandgardens.com/decor/kitchens/kitchen-colors-designers-want-to-see-more-of,25,match_relevant_non_realtor,70,relevant,False,relevant,url_only,Kitchen color/design trends
+dev,match_log,homesandgardens.com/decor/bathrooms/bathroom-color-trends-2027,94,match_relevant_non_realtor,74,relevant,False,relevant,url_only,Bathroom color/design trends
+dev,match_log,goodhousekeeping.com/home/decorating-ideas/g73533444/bedroom-paint-colors,92,match_relevant_non_realtor,74,relevant,False,relevant,url_only,Bedroom paint color decorating guide
+dev,match_log,zillow.com/homes/for_sale,95,match_relevant_non_realtor,90,relevant,False,relevant,url_only,US homes-for-sale search on Zillow
+dev,match_log,remax.com/homes-for-sale/tx/laredo/city/4841464,13,match_relevant_non_realtor,84,relevant,False,relevant,url_only,US city homes-for-sale listings on RE/MAX
+dev,match_log,zillow.com/homes/for_sale/9_p,15,match_relevant_non_realtor,90,relevant,False,relevant,url_only,US homes-for-sale paginated listings on Zillow
+dev,match_log,goodhousekeeping.com/home/craft-ideas/a74471010/napkin-folding-ideas,98,match_uncertain_peripheral,40,uncertain,True,irrelevant,url_only,"Table napkin craft tutorial, not home-buying/design/renovation"
+dev,match_log,goodhousekeeping.com/home/craft-ideas/a74514378/christmas-craft-ideas,91,match_uncertain_peripheral,40,uncertain,True,irrelevant,url_only,"Christmas craft DIY, not home-buying/design/renovation"
+dev,match_log,midwestliving.com/beautiful-christmas-living-rooms-11863213,20,match_uncertain_peripheral,40,uncertain,True,uncertain,url_only,Seasonal Christmas living-room decor; mixes holiday and interior design
+dev,match_log,countryliving.com/home-design/decorating-ideas/g24561200/rustic-christmas-trees,89,match_uncertain_peripheral,56,uncertain,True,uncertain,url_only,Holiday mini Christmas tree decorating; borderline seasonal decor
+dev,match_log,jerseydigs.com/nj-christmas-towns,15,match_uncertain_peripheral,40,uncertain,True,uncertain,url_only,NJ Christmas towns feature; borderline seasonal/neighborhood topic
+dev,match_log,newengland.com/living/homes/a-historic-greek-revival-in-maine-decks-the-halls-with-cozy-christmas-charm,21,match_uncertain_peripheral,40,uncertain,True,uncertain,url_only,Historic Maine home tour with holiday decor; mixes architecture and seasonal
+dev,match_log,goodhousekeeping.com/home/gardening/advice/g1174/deadly-poisonous-plants,85,match_uncertain_other,54,uncertain,True,irrelevant,url_only,"Poisonous plant safety advice, not landscaping design or buying"
+dev,match_log,omaha.com/life-entertainment/local/home-gardening/collection_4ce49cac-4a1f-5b74-bf09-7910fa50a539.html,20,match_uncertain_other,50,uncertain,True,uncertain,url_only,Home-gardening collection with UUID slug; URL does not show scope
+dev,match_log,zillow.com/henderson-nv,12,match_uncertain_other,58,uncertain,True,uncertain,url_only,Zillow city root does not specify for-sale vs. rental listings
+dev,match_log,inquirer.com/real-estate/commercial/homeless-shelter-race-street-labs-delay-katherine-gilmore-richardson-20261201.html,84,match_uncertain_other,44,uncertain,True,irrelevant,url_only,Commercial real estate / civic shelter delay news
+dev,match_log,homesandgardens.com/ideas/living-room-sofa-ideas,20,match_uncertain_other,54,uncertain,True,relevant,url_only,Living room sofa/interior decor ideas
+dev,match_log,realtor.ca/map,53,match_uncertain_other,50,uncertain,True,uncertain,url_only,realtor.ca/map uses Canadian ccTLD without explicit sale/rental path
+dev,match_log,zillow.com/homes/for_rent,49,match_irrelevant_non_realtor,8,irrelevant,False,irrelevant,url_only,Rental-only search on Zillow
+dev,match_log,zillow.com/lubbock-tx/rentals,12,match_irrelevant_non_realtor,8,irrelevant,False,irrelevant,url_only,Rental-only city search on Zillow
+dev,match_log,remax.ca/on/brantford-real-estate,13,match_irrelevant_non_realtor,10,irrelevant,False,irrelevant,url_only,Canadian city real-estate listings on remax.ca
+dev,match_log,zillow.com/san-antonio-tx/rentals,12,match_irrelevant_non_realtor,8,irrelevant,False,irrelevant,url_only,Rental-only city search on Zillow
+dev,match_log,remax.ca/ab/calgary-real-estate,18,match_irrelevant_non_realtor,10,irrelevant,False,irrelevant,url_only,Canadian city real-estate listings on remax.ca
+dev,match_log,zillow.com/fort-collins-co/rentals,11,match_irrelevant_non_realtor,8,irrelevant,False,irrelevant,url_only,Rental-only city search on Zillow
+dev,miss_log,dailymail.com/real-estate/article-16337453/michael-caine-property-empire-london-miami.html,14,miss_predicted_relevant,74,relevant,False,irrelevant,url_only,Celebrity actor property-empire gossip story
+dev,miss_log,nypost.com/2026/12/02/us-news/glendales-massive-water-bill-hike-sparks-outrage-from-homeowners,12,miss_predicted_relevant,70,relevant,False,irrelevant,url_only,"Local municipal water-bill dispute, not buying/renovation"
+dev,miss_log,buzzfeed.com/lizmrichardson/modern-home-design-trends-people-hate-2026-fs,14,miss_predicted_relevant,74,relevant,False,relevant,url_only,Modern home design trends article
+dev,miss_log,nypost.com/2026/10/03/real-estate/la-mansion-tax-blocked-9100-homes-killed-16650-jobs-and-cost-452m-report,9,miss_predicted_relevant,74,relevant,False,relevant,url_only,Housing supply and home-sale mansion-tax policy story
+dev,miss_log,ew.com/playboy-mansion-guard-reveals-pamela-anderson-hugh-hefner-always-let-in-12295837,9,miss_predicted_relevant,70,relevant,False,irrelevant,url_only,Celebrity/Playboy gossip article
+dev,miss_log,wlos.com/news/local/hot-springs-wins-renew-nc-grant-renovate-town-halls-second-floor-businesses-helene-governor-josh-stein-mayor-norton-western-north-carolina-community,10,miss_predicted_relevant,70,relevant,False,irrelevant,url_only,Municipal town-hall/commercial renovation grant news
+dev,miss_log,nypost.com/2026/12/02/real-estate/warren-buffett-never-left-the-omaha-home-he-bought-in-1958,12,miss_predicted_relevant,74,relevant,False,irrelevant,url_only,Billionaire human-interest home story
+dev,miss_log,monvalleyindependent.com/2026/11/30/john-mcluckie-20261130-0736-520527,19,miss_opaque_or_root,50,uncertain,True,uncertain,url_only,Opaque person-name local news URL without topic clues
+dev,miss_log,atlas.taboolanews.com/new-summary-page/-7091189530568681857,9,miss_opaque_or_root,50,uncertain,True,uncertain,url_only,Opaque Taboola numeric ID URL; no topic evidence
+dev,miss_log,basketball-reference.com/players/w/willizi01.html,10,miss_opaque_or_root,50,uncertain,True,irrelevant,url_only,NBA player stats page (sports)
+dev,miss_log,pro-football-reference.com/players/a/allejo02.htm,10,miss_opaque_or_root,50,uncertain,True,irrelevant,url_only,NFL player stats page (sports)
+dev,miss_log,atlas.taboolanews.com/video-page/-1826541615580076203,19,miss_opaque_or_root,50,uncertain,True,uncertain,url_only,Opaque Taboola video ID URL; no topic evidence
+dev,miss_log,fox4news.com,19,miss_opaque_or_root,50,uncertain,True,uncertain,url_only,Bare local TV news root domain; mixed topics
+dev,miss_log,caranddriver.com/features/g70075403/editors-choice-2026-luxury-suvs,20,miss_uncertain_high_vol,50,uncertain,True,irrelevant,url_only,Automotive SUV editors-choice shopping guide
+dev,miss_log,caranddriver.com/reviews/a74531755/2026-jeep-wrangler-willys-392-test,18,miss_uncertain_high_vol,50,uncertain,True,irrelevant,url_only,Automotive Jeep review
+dev,miss_log,buzzfeed.com/jennifer_mcphee/people-share-the-worst-things-theyve-ever-done,18,miss_uncertain_high_vol,50,uncertain,True,irrelevant,url_only,General lifestyle/confessions BuzzFeed post
+dev,miss_log,townandcountrymag.com/leisure/arts-and-culture/g13787924/hanukkah-facts-history-story,21,miss_uncertain_high_vol,50,uncertain,True,irrelevant,url_only,"Holiday history/culture article, unrelated to housing"
+dev,miss_log,menshealth.com/nutrition/g20088471/foods-high-in-fiber,18,miss_uncertain_high_vol,50,uncertain,True,irrelevant,url_only,Nutrition/health fiber foods article
+dev,miss_log,bubbleshooter.net/original-bubble-shooter,16,miss_uncertain_random,50,uncertain,True,irrelevant,url_only,Casual browser game (gaming)
+dev,miss_log,playscrabble.com/daily-challenge,11,miss_uncertain_random,50,uncertain,True,irrelevant,url_only,Word game daily challenge (gaming)
+dev,miss_log,bonsaimary.com/restaurant-habits-that-are-normal-in-the-south-but-confuse-everyone-else.html,13,miss_uncertain_random,50,uncertain,True,irrelevant,url_only,Restaurant habits/dining article
+dev,miss_log,przegladsportowy.onet.pl/pilka-nozna/laliga/koszmar-dluga-przerwa-laminea-yamala-barcelona-wydala-komunikat/rrgd260,10,miss_uncertain_random,50,uncertain,True,irrelevant,url_only,European soccer injury news (sports)
+dev,miss_log,onlineradiobox.com/us/kxolfm,11,miss_uncertain_random,50,uncertain,True,irrelevant,url_only,Online radio station stream
+dev,miss_log,wfaa.com/weather,13,miss_irrelevant_random,8,irrelevant,False,irrelevant,url_only,Weather section page
+dev,miss_log,eatingwell.com/article/7934351/things-you-should-never-do-after-5-p-m-if-you-re-trying-to-lose-weight,11,miss_irrelevant_random,14,irrelevant,False,irrelevant,url_only,Weight-loss nutrition article
+dev,miss_log,jsonline.com/sports,22,miss_irrelevant_random,8,irrelevant,False,irrelevant,url_only,Sports section page
+dev,miss_log,buzzfeed.com/games,21,miss_irrelevant_random,8,irrelevant,False,irrelevant,url_only,Games section page
+dev,miss_log,apnews.com/article/north-korea-kim-missile-engine-test-us-bdc130f08bed4fd569bdd041ce2c67aa,20,miss_irrelevant_random,12,irrelevant,False,irrelevant,url_only,Geopolitics/missile news (politics)
+dev,miss_log,pagesix.com/2026/12/03/hollywood/super-rich-spend-millions-at-art-basel-preview-and-mingle-with-stars-including-leonardo-dicaprio,11,miss_irrelevant_random,14,irrelevant,False,irrelevant,url_only,Celebrity Art Basel gossip story

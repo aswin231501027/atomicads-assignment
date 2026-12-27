@@ -1,0 +1,7 @@
+{
+  "origin": "https://rvinspiration.com",
+  "status": "fetched",
+  "http_status": 200,
+  "body": "User-Agent: *\nDisallow: /wp-admin/\nAllow: /wp-admin/admin-ajax.php\nDisallow: /wp-content/uploads/wpforms/\nSitemap: https://rvinspiration.com/sitemap_index.xml",
+  "fetched_at": "2026-12-24T17:56:24+00:00"
+}

@@ -1,0 +1,7 @@
+100M daily requests, 20M matched, 80M missed. 56,530 eligible URLs/day.
+60% hit rate | 22,612 fetches/day | 678,360/month | 101.75 GB inbound at 150 KB/page | 188.4 minutes at 2 pages/s across domains
+80% hit rate | 11,306 fetches/day | 339,180/month | 50.88 GB inbound at 150 KB/page | 94.2 minutes at 2 pages/s across domains
+90% hit rate | 5,653 fetches/day | 169,590/month | 25.44 GB inbound at 150 KB/page | 47.1 minutes at 2 pages/s across domains
+Mean cached record 2,218 bytes. At 80% hits, seven days of fresh records occupy 0.176 GB before metadata and backups.
+Monthly USD assumptions {'compute and queue': (80, 150), 'storage and backups': (10, 20), 'network': (5, 25)}
+Monthly range [95, 195]

@@ -1,0 +1,9 @@
+{
+  "origin": "https://kristv.com",
+  "final_url": "https://www.kristv.com/robots.txt",
+  "status": "fetched",
+  "http_status": 200,
+  "redirects": 2,
+  "body": "User-agent: GPTBot\nDisallow: /\n\nUser-agent: Google-Extended\nDisallow: /\n\nUser-Agent: AmazonAdBot\nAllow: /\nDisallow: /_debug/\nDisallow: /_plugins/\nDisallow: /ajax/\nDisallow: /cms/\n\nUser-Agent: *\nDisallow: /_debug/\nDisallow: /_plugins/\nDisallow: /ajax/\nDisallow: /cms/\nDisallow: /search?\n\nSitemap: https://www.kristv.com/sitemap.xml\nSitemap: https://www.kristv.com/news-sitemap-content.xml",
+  "fetched_at": "2026-12-24T18:03:03+00:00"
+}

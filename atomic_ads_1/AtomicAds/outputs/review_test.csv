@@ -1,0 +1,71 @@
+split,source_log,url,sampled_count,stratum,model_score,predicted_band,needs_review,human_label,evidence_source,explanation
+test,match_log,realtor.com/realestateandhomes-detail/13596-w-fountain-ct_new-berlin_wi_53151_m86791-74637,16,match_realtor_listings,92,relevant,False,relevant,url_only,US property detail listing on Realtor
+test,match_log,realtor.com/realestateandhomes-search/columbia-station_oh,24,match_realtor_listings,90,relevant,False,relevant,url_only,US city homes-for-sale search on Realtor
+test,match_log,realtor.com/realestateandhomes-search/woodstock_ct,14,match_realtor_listings,90,relevant,False,relevant,url_only,US city homes-for-sale search on Realtor
+test,match_log,realtor.com/realestateandhomes-search/surf-city_nc,12,match_realtor_listings,90,relevant,False,relevant,url_only,US city homes-for-sale search on Realtor
+test,match_log,realtor.com/realestateandhomes-search/austin_tx,64,match_realtor_listings,90,relevant,False,relevant,url_only,US city homes-for-sale search on Realtor
+test,match_log,realtor.com/realestateandhomes-search/johnstown_pa,32,match_realtor_listings,90,relevant,False,relevant,url_only,US city homes-for-sale search on Realtor
+test,match_log,realtor.com/international/bz/map,14,match_realtor_noncore,8,irrelevant,False,irrelevant,url_only,Non-US Belize map on Realtor international
+test,match_log,realtor.com/news/celebrity-real-estate/paris-hilton-turning-los-angeles-home-into-hotel,36,match_realtor_noncore,8,irrelevant,False,irrelevant,url_only,Celebrity real estate news on Realtor
+test,match_log,realtor.com/apartments/washington_dc,13,match_realtor_noncore,8,irrelevant,False,irrelevant,url_only,Rental-only apartment search on Realtor
+test,match_log,realtor.com/apartments/summit_nj,12,match_realtor_noncore,8,irrelevant,False,irrelevant,url_only,Rental-only apartment search on Realtor
+test,match_log,realtor.com/rentals,92,match_realtor_noncore,8,irrelevant,False,irrelevant,url_only,Rental-only landing page on Realtor
+test,match_log,rightmove.co.uk/property-to-rent/find.html,98,match_cctld_or_ambiguous,8,irrelevant,False,irrelevant,url_only,UK rental listings on Rightmove
+test,match_log,nypost.com/2026/11/03/real-estate/nyc-woman-discovers-shes-been-paying-her-neighbors-electricity-bill-for-10-years,87,match_cctld_or_ambiguous,74,relevant,False,irrelevant,url_only,Human-interest neighbor utility bill story under /real-estate/
+test,match_log,remax.ca/on/brampton-rentals-for-sale,12,match_cctld_or_ambiguous,10,irrelevant,False,irrelevant,url_only,Canadian rental listings on remax.ca
+test,match_log,nypost.com/2026/11/30/real-estate/overtime-pays-a-fortune-for-city-painters-with-one-correction-boss-hauling-in-328k,82,match_cctld_or_ambiguous,44,uncertain,True,irrelevant,url_only,Municipal labor/overtime story misfiled under /real-estate/
+test,match_log,remax.ca/ab/lethbridge-real-estate,12,match_cctld_or_ambiguous,10,irrelevant,False,irrelevant,url_only,Canadian city real-estate listings on remax.ca
+test,match_log,zillow.com/homes,99,match_relevant_non_realtor,90,relevant,False,relevant,url_only,US homes landing page on Zillow
+test,match_log,homesandgardens.com/interior-design/curtain-trends-2026,17,match_relevant_non_realtor,74,relevant,False,relevant,url_only,Interior design curtain trends
+test,match_log,goodhousekeeping.com/home/renovation/a74054431/best-thermostat-setting-for-heating,36,match_relevant_non_realtor,70,relevant,False,uncertain,url_only,Thermostat heating tip under /renovation/; utility advice rather than remodel
+test,match_log,remax.com/homes-for-sale/mo,18,match_relevant_non_realtor,84,relevant,False,relevant,url_only,US state homes-for-sale listings on RE/MAX
+test,match_log,homesandgardens.com/interior-design/paint/how-to-paint-over-wallpaper,14,match_relevant_non_realtor,74,relevant,False,relevant,url_only,Interior paint/wall renovation DIY guide
+test,match_log,goodhousekeeping.com/home/decorating-ideas/g40093325/kitchen-lighting-ideas,17,match_relevant_non_realtor,74,relevant,False,relevant,url_only,Kitchen lighting decorating ideas
+test,match_log,housebeautiful.com/room-decorating/kitchens/g70392549/best-kitchen-backsplash-ideas,88,match_relevant_non_realtor,74,relevant,False,relevant,url_only,Kitchen backsplash design/renovation ideas
+test,match_log,goodhousekeeping.com/home/cleaning/tips/a16037/stains-felt-marker-may07,31,match_uncertain_peripheral,40,uncertain,True,irrelevant,url_only,"Marker stain cleaning tip, not buying/design/renovation"
+test,match_log,goodhousekeeping.com/home/organizing/g70943340/just-in-case-things-organizers-say-you-dont-need,26,match_uncertain_peripheral,40,uncertain,True,irrelevant,url_only,"General decluttering/organizing tips, not buying/design/renovation"
+test,match_log,goodhousekeeping.com/home/gardening/a20705680/christmas-cactus-care,88,match_uncertain_peripheral,40,uncertain,True,irrelevant,url_only,"Holiday houseplant care tip, not landscaping/buying"
+test,match_log,countryliving.com/home-design/decorating-ideas/g316/decorate-mini-christmas-trees,96,match_uncertain_peripheral,56,uncertain,True,uncertain,url_only,Seasonal mini Christmas tree decorating; borderline holiday decor
+test,match_log,goodhousekeeping.com/home/cleaning/a70699652/how-to-kill-fruit-flies-per-experts,91,match_uncertain_peripheral,40,uncertain,True,irrelevant,url_only,"Fruit-fly pest control tip, not buying/design/renovation"
+test,match_log,goodhousekeeping.com/home/cleaning/a73475235/how-to-make-tarnished-silver-shine,29,match_uncertain_peripheral,40,uncertain,True,irrelevant,url_only,"Silver polishing cleaning tip, not buying/design/renovation"
+test,match_log,pcmag.com/picks/the-best-smart-home-devices,84,match_uncertain_other,50,uncertain,True,irrelevant,url_only,Tech shopping roundup (/picks/ smart home devices)
+test,match_log,barndominiumlife.com/best-40x60-barndominiums,15,match_uncertain_other,54,uncertain,True,relevant,url_only,Barndominium home-build design/plans article
+test,match_log,bobvila.com/lawn-and-garden/bird-feeder-mistakes,26,match_uncertain_other,54,uncertain,True,irrelevant,url_only,"Bird feeder hobby advice, not landscaping design or buying"
+test,match_log,goodhousekeeping.com/home/organizing/g71361489/fridge-items-to-toss,83,match_uncertain_other,54,uncertain,True,irrelevant,url_only,"Fridge food-organizing tip, not buying/design/renovation"
+test,match_log,homesandgardens.com/dining-rooms/how-far-above-a-table-should-a-light-hang,16,match_uncertain_other,54,uncertain,True,relevant,url_only,Dining room lighting placement interior design guide
+test,match_log,homesandgardens.com/kitchens/kitchen-rug-placement-rules,17,match_uncertain_other,54,uncertain,True,relevant,url_only,Kitchen rug placement interior design guide
+test,match_log,thepioneerwoman.com/home-lifestyle/crafts-diy/a69058399/simmer-pot-recipes,38,match_irrelevant_non_realtor,12,irrelevant,False,irrelevant,url_only,Simmer pot recipe/craft article
+test,match_log,zillow.com/new-orleans-la/rentals,14,match_irrelevant_non_realtor,8,irrelevant,False,irrelevant,url_only,Rental-only city search on Zillow
+test,match_log,zillow.com/portland-or/rentals,19,match_irrelevant_non_realtor,8,irrelevant,False,irrelevant,url_only,Rental-only city search on Zillow
+test,match_log,rightmove.co.uk/property-for-sale/find.html,70,match_irrelevant_non_realtor,10,irrelevant,False,irrelevant,url_only,UK homes-for-sale listings on Rightmove
+test,match_log,zillow.com/tampa-fl/rentals,13,match_irrelevant_non_realtor,8,irrelevant,False,irrelevant,url_only,Rental-only city search on Zillow
+test,match_log,jerseydigs.com/new-jersey-apartment-construction,42,match_irrelevant_non_realtor,12,irrelevant,False,uncertain,url_only,Apartment construction in NJ; URL does not clarify rental vs. condo
+test,miss_log,financialsamurai.com/pay-off-mortgage-before-retirement,10,miss_predicted_relevant,82,relevant,False,relevant,url_only,Mortgage payoff / home-financing guide
+test,miss_log,nypost.com/2026/07/29/real-estate/real-estate-broker-alan-gabay-is-looking-to-meet-the-one,11,miss_predicted_relevant,74,relevant,False,irrelevant,url_only,Dating/human-interest broker profile under /real-estate/
+test,miss_log,yahoo.com/finance/real-estate/articles/jpmorgan-bad-news-americans-waiting-181814434.html,10,miss_predicted_relevant,74,relevant,False,uncertain,url_only,Truncated Yahoo Finance real-estate slug; could be buyers or REIT stocks
+test,miss_log,thestreet.com/real-estate/jeff-bezos-has-a-simple-fix-for-the-housing-crisis-but-silicon-valleys-ai-boom-just-created-a-new-catch,10,miss_predicted_relevant,74,relevant,False,uncertain,url_only,Housing crisis headline mixed with billionaire/AI tech angle
+test,miss_log,chicagotribune.com/2026/11/27/column-new-architecture-books-keegan,9,miss_predicted_relevant,70,relevant,False,irrelevant,url_only,"Architecture book review column, not buyer/renovation advice"
+test,miss_log,boredpanda.com/funny-terrible-real-estate-listings,12,miss_predicted_relevant,74,relevant,False,irrelevant,url_only,Funny/viral bad real-estate listings humor roundup
+test,miss_log,nypost.com/2026/10/23/real-estate/simone-biles-in-tears-as-she-and-jonathan-owens-sell-lavish-texas-home-for-up-to-1-24m,15,miss_predicted_relevant,74,relevant,False,irrelevant,url_only,Celebrity athlete luxury home sale story
+test,miss_log,basketball-reference.com/teams/okc/2027.html,10,miss_opaque_or_root,50,uncertain,True,irrelevant,url_only,NBA team stats page (sports)
+test,miss_log,rollingstone.com/music/music-lists/best-songs-of-2026-1235657548/sombr-homewrecker-2-1235657788,13,miss_opaque_or_root,50,uncertain,True,irrelevant,url_only,Music list/song review (entertainment)
+test,miss_log,signupgenius.com/go/10c0d45a5ac2eaafec07-67134824-holiday,11,miss_opaque_or_root,40,uncertain,True,irrelevant,url_only,Opaque event signup URL with holiday keyword
+test,miss_log,atlas.taboolanews.com/video-page/2220350646723528326,21,miss_opaque_or_root,50,uncertain,True,uncertain,url_only,Opaque Taboola video ID URL; no topic evidence
+test,miss_log,atlas.taboolanews.com/video-page/6522082056252115108,19,miss_opaque_or_root,50,uncertain,True,uncertain,url_only,Opaque Taboola video ID URL; no topic evidence
+test,miss_log,ouest-france.fr,19,miss_opaque_or_root,50,uncertain,True,uncertain,url_only,Bare French news root domain; mixed topics
+test,miss_log,dailymail.com/news/us/index.html,18,miss_uncertain_high_vol,50,uncertain,True,uncertain,url_only,Broad US news section index; mixed topics
+test,miss_log,metro.co.uk/2026/12/03/fart-fetishes-among-fastest-growing-desires-smellier-better-29833060,18,miss_uncertain_high_vol,50,uncertain,True,irrelevant,url_only,Unrelated adult/tabloid news story
+test,miss_log,simpleflying.com/5-reasons-why-pilots-prefer-the-boeing-787,20,miss_uncertain_high_vol,50,uncertain,True,irrelevant,url_only,Aviation/Boeing 787 article
+test,miss_log,modernhoney.com/peanut-butter-blossoms,18,miss_uncertain_high_vol,50,uncertain,True,irrelevant,url_only,Cookie recipe (recipes/cooking)
+test,miss_log,dailymotion.com/video/xc1lqkq,18,miss_uncertain_high_vol,50,uncertain,True,uncertain,url_only,Opaque Dailymotion video ID URL; no topic evidence
+test,miss_log,howsweeteats.com/2020/05/baked-beans,9,miss_uncertain_random,50,uncertain,True,irrelevant,url_only,Baked beans recipe (recipes/cooking)
+test,miss_log,cardgames.io/cribbage,11,miss_uncertain_random,50,uncertain,True,irrelevant,url_only,Online cribbage card game (gaming)
+test,miss_log,easybib.com/mla/website-citation/search,10,miss_uncertain_random,50,uncertain,True,irrelevant,url_only,Academic citation generator tool
+test,miss_log,popsci.com/science/world-end-overpopulation-doomsday-november-2026,10,miss_uncertain_random,50,uncertain,True,irrelevant,url_only,General science/doomsday article
+test,miss_log,tastesbetterfromscratch.com/funeral-potatoes,11,miss_uncertain_random,50,uncertain,True,irrelevant,url_only,Potato recipe (recipes/cooking)
+test,miss_log,yahoo.com/finance/economy/policy/articles/president-donald-trumps-big-beautiful-115602732.html,9,miss_irrelevant_random,12,irrelevant,False,irrelevant,url_only,Presidential/economic policy news (politics)
+test,miss_log,saltandlavender.com/lemon-chicken-orzo-soup,13,miss_irrelevant_random,12,irrelevant,False,irrelevant,url_only,Soup recipe (recipes/cooking)
+test,miss_log,allrecipes.com/no-chill-christmas-cookies-12275793,14,miss_irrelevant_random,12,irrelevant,False,irrelevant,url_only,Christmas cookies recipe (recipes/cooking)
+test,miss_log,lotr.fandom.com/wiki/arda,9,miss_irrelevant_random,8,irrelevant,False,irrelevant,url_only,LOTR fandom wiki page (gaming/entertainment)
+test,miss_log,givemesport.com/wwe-plans-oba-femi-tragic-passing-bronson-reed,20,miss_irrelevant_random,14,irrelevant,False,irrelevant,url_only,WWE wrestling news (sports/entertainment)
+test,miss_log,thecountrycook.net/crock-pot-cowboy-casserole,13,miss_irrelevant_random,12,irrelevant,False,irrelevant,url_only,Casserole recipe (recipes/cooking)

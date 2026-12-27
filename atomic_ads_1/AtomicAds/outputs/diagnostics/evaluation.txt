@@ -1,0 +1,62 @@
+NOTE: Sample is deliberately stratified (high-volume + random draws). Metrics below are diagnostic only and are NOT representative of all traffic without stratum-probability reweighting.
+
+================ review_final_unseen.csv (90 URLs) ================
+
+--- Unweighted (per URL) (total=90) ---
+Confusion matrix (rows=review, cols=predicted):
+  review/pred  |   relevant |  uncertain | irrelevant
+  relevant     |         23 |          2 |          5
+  uncertain    |          3 |         11 |          1
+  irrelevant   |          4 |         16 |         25
+Left uncertain by reviewer: 16.7% (15/90) | by model: 32.2% (29/90)
+Abstained (model=uncertain) on clearly labelled rows: 24.0% (18/75)
+Relevant-class metrics on clearly labelled examples (review in {relevant, irrelevant}):
+  Precision (pred=relevant):                     85.2% (23/27)
+  Recall (excluding model=uncertain abstentions): 82.1% (23/28)
+  Recall (treating model=uncertain as not-rel):   76.7% (23/30)
+
+--- Weighted (by sampled_count) (total=2,527) ---
+Confusion matrix (rows=review, cols=predicted):
+  review/pred  |   relevant |  uncertain | irrelevant
+  relevant     |        717 |         51 |        312
+  uncertain    |         61 |        224 |         10
+  irrelevant   |        112 |        525 |        515
+Left uncertain by reviewer: 11.7% (295/2,527) | by model: 31.7% (800/2,527)
+Abstained (model=uncertain) on clearly labelled rows: 25.8% (576/2,232)
+Relevant-class metrics on clearly labelled examples (review in {relevant, irrelevant}):
+  Precision (pred=relevant):                     86.5% (717/829)
+  Recall (excluding model=uncertain abstentions): 69.7% (717/1,029)
+  Recall (treating model=uncertain as not-rel):   66.4% (717/1,080)
+
+Disagreements (review != predicted):
+  [ 85] review=relevant   pred=irrelevant ( 32) | homesandgardens.com/decor/christmas-tree-ideas -- Tree styling ideas are seasonal home decor.
+  [ 72] review=relevant   pred=irrelevant ( 32) | countryliving.com/home-design/decorating-ideas/a63118389/outdoor-christmas-decor-ideas -- Exterior lights and greenery address curb appeal.
+  [ 61] review=relevant   pred=irrelevant ( 32) | countryliving.com/home-design/decorating-ideas/a62939218/how-to-hang-christmas-lights-like-a-pro -- Tree lighting instructions help with home decorating.
+  [ 23] review=irrelevant pred=uncertain  ( 44) | houstonchronicle.com/business/real-estate/article/tesla-baytown-industrial-warehouse-lease-22550185.php -- Tesla warehouse lease is industrial property. The cached challenge provides no article.
+  [ 34] review=irrelevant pred=uncertain  ( 54) | homesandgardens.com/decor/seasonal/nostalgic-christmas-table-decor-from-lenox -- Branded Lenox serveware promotion focuses on products.
+  [ 37] review=relevant   pred=irrelevant ( 32) | thepioneerwoman.com/home-lifestyle/crafts-diy/g74565609/rustic-christmas-decorating-ideas -- DIY rustic styling offers home decorating projects.
+  [ 10] review=uncertain  pred=irrelevant ( 10) | nypost.com/2026/12/02/real-estate/sonoma-ranch-and-vineyard-once-owned-by-hollywood-actors-lists-for-9-5m -- The Sonoma listing mixes a vineyard operation with a residential ranch and celebrity history.
+  [ 39] review=relevant   pred=uncertain  ( 54) | realsimple.com/christmas-decorating-trends-2026-12249603 -- Vintage silver and color trends are seasonal styling advice.
+  [ 79] review=irrelevant pred=relevant   ( 74) | housebeautiful.com/design-inspiration/real-estate/g73598492/countries-that-give-citizenship-for-real-estate -- Citizenship through foreign real estate concerns migration investment.
+  [ 40] review=uncertain  pred=relevant   ( 70) | goodhousekeeping.com/home/renovation/a62803227/water-heater-buying-guide -- Water heater selection could be renovation advice or product shopping.
+  [ 87] review=irrelevant pred=uncertain  ( 40) | goodhousekeeping.com/home/a73727018/how-to-get-rid-of-gnats-in-house -- Gnat removal is pest control.
+  [ 87] review=irrelevant pred=uncertain  ( 40) | goodhousekeeping.com/home/cleaning/a73982173/how-to-get-rid-of-mice-in-your-home -- Mouse removal is pest control.
+  [ 80] review=irrelevant pred=uncertain  ( 50) | thepioneerwoman.com/home-lifestyle/pets/g70158640/medium-sized-dog-breeds-guide -- Dog breed selection concerns pets.
+  [ 77] review=irrelevant pred=uncertain  ( 43) | townandcountrymag.com/style/home-decor/a69438739/best-mahjong-sets -- Best mahjong sets is a shopping roundup.
+  [ 12] review=relevant   pred=uncertain  ( 50) | cbsnews.com/minnesota/news/minnesota-pay-property-taxes-bills-levies -- Minnesota property tax levies affect local ownership costs.
+  [ 57] review=relevant   pred=irrelevant ( 10) | nypost.com/2026/11/30/real-estate/this-9-95m-new-york-home-got-a-hollywood-makeover-for-focker-in-law -- The excerpt confirms a New York home on sale for $9.95M despite the film angle.
+  [ 12] review=irrelevant pred=relevant   ( 74) | yahoo.com/finance/real-estate/articles/forget-realty-income-3-high-121709919.html -- Realty Income appears in an investment comparison.
+  [ 11] review=uncertain  pred=relevant   ( 70) | trending.thespun.com/trending/james-franklin-penn-state-mansion-listed-2-49-million -- A sports figure and a mansion listing suggest competing topics.
+  [ 11] review=irrelevant pred=relevant   ( 74) | yahoo.com/finance/real-estate/articles/4-5-yielding-dividend-stock-204101717.html -- Dividend stock yield concerns securities.
+  [ 10] review=irrelevant pred=relevant   ( 74) | 2.boredpanda.com/funny-terrible-real-estate-listings -- Bad listings are presented as humor.
+  [ 10] review=uncertain  pred=relevant   ( 74) | yahoo.com/finance/real-estate/articles/sells-wyoming-ranch-4-2-103245624.html -- A Wyoming ranch sale might be agricultural or residential.
+  [ 18] review=irrelevant pred=uncertain  ( 50) | bearswire.usatoday.com -- Bears coverage is sports reporting.
+  [ 18] review=irrelevant pred=uncertain  ( 50) | larepublica.pe -- Peru news homepage has no US housing focus.
+  [ 18] review=irrelevant pred=uncertain  ( 50) | nytimes.com/athletic -- The Athletic is sports coverage.
+  [ 18] review=irrelevant pred=uncertain  ( 50) | pro-football-reference.com/players/w/walkke00.htm -- Football player statistics.
+  [ 10] review=irrelevant pred=uncertain  ( 50) | finance.yahoo.com/watchlist/pf_5/view/v1 -- Portfolio watchlist concerns investments.
+  [ 12] review=irrelevant pred=uncertain  ( 50) | slickdeals.net/forums/forumdisplay.php -- Deals forum is shopping content.
+  [ 14] review=irrelevant pred=uncertain  ( 50) | olx.com.br/estado-pr/regiao-de-curitiba-e-paranagua -- Curitiba area marketplace is outside the US.
+  [ 10] review=irrelevant pred=uncertain  ( 50) | time.is/pst -- Pacific time lookup.
+  [ 10] review=irrelevant pred=uncertain  ( 50) | finance.yahoo.com/quote/jpm -- JPM stock quote.
+  [  9] review=irrelevant pred=uncertain  ( 50) | fortune.com/2026/12/03/anthropic-ipo-ai-startups-low-calorie-growth-frontier-labs-kalepa -- AI startup IPO coverage concerns finance.

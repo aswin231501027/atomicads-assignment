@@ -1,0 +1,42 @@
+{
+  "removed_count": 4,
+  "added_count": 7,
+  "before": {
+    "target_count": 1000,
+    "matched_urls": 10000,
+    "matched_reqs": 193125,
+    "urls_by_band": {
+      "relevant": 8967,
+      "uncertain": 702,
+      "irrelevant": 331
+    },
+    "reqs_by_band": {
+      "relevant": 170697,
+      "uncertain": 15885,
+      "irrelevant": 6543
+    }
+  },
+  "after": {
+    "target_count": 1003,
+    "matched_urls": 9945,
+    "matched_reqs": 192158,
+    "urls_by_band": {
+      "relevant": 8974,
+      "uncertain": 696,
+      "irrelevant": 275
+    },
+    "reqs_by_band": {
+      "relevant": 170771,
+      "uncertain": 15773,
+      "irrelevant": 5614
+    }
+  },
+  "delta": {
+    "matched_urls": -55,
+    "matched_reqs": -967,
+    "relevant_reqs": 74,
+    "uncertain_reqs": -112,
+    "irrelevant_reqs": -929
+  },
+  "removed_with_surviving_ancestor": []
+}

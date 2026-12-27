@@ -1,0 +1,9 @@
+{
+  "origin": "https://www.blesserhouse.com",
+  "final_url": "https://www.blesserhouse.com/robots.txt",
+  "status": "fetched",
+  "http_status": 200,
+  "redirects": 0,
+  "body": "# ======Raptive Begin======\n\t\t\nUser-agent: ChatGPT-User\nDisallow: /\n\t\t\t\nUser-agent: GPTBot\nDisallow: /\n\t\t\t\nUser-agent: Google-Extended\nDisallow: /\n\t\t\t\nUser-agent: anthropic-ai\nDisallow: /\n\t\t\t\nUser-agent: Claude-Web\nDisallow: /\t\t\n\t\t\t\nUser-agent: PiplBot\nDisallow: /\t\t\n\t\t\t\nUser-agent: CCbot\nDisallow: /\t\t\n\t\t\t\nUser-agent: FacebookBot\nDisallow: /\t\t\n\t\t\t\n# ======Raptive End======\n\t\t\n# START YOAST BLOCK\n# ---------------------------\nUser-agent: *\n# Prevent Crawling Unnecessary Endpoints - Dynamically added by BigScoots\nDisallow: /cdn-cgi/\nDisallow: /wp-admin/\nDisallow: /wp-json/\nDisallow: /*?s=\nDisallow: /*?attachment_id=\nDisallow: /*?add-to-cart=\nDisallow: /*&add-to-cart=\nDisallow: /*?add_to_wishlist=\nDisallow: /*&add_to_wishlist=\n# End of rules dynamically added by BigScoots\nDisallow:\n\nSitemap: https://www.blesserhouse.com/sitemap_index.xml\n# ---------------------------\n# END YOAST BLOCK",
+  "fetched_at": "2026-12-24T18:02:58+00:00"
+}

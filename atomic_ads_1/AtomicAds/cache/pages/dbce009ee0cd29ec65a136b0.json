@@ -1,0 +1,8 @@
+{
+  "url": "realtor.com/realestateandhomes-search/hurricane_wv/pg-2",
+  "status": "blocked_robots_unavailable",
+  "failure_reason": "robots.txt inaccessible (unavailable_http_301); skipped conservatively",
+  "robots_status": "unavailable_http_301",
+  "final_url": "https://realtor.com/realestateandhomes-search/hurricane_wv/pg-2",
+  "source": "restored from crawl_results.csv"
+}

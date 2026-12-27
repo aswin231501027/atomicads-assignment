@@ -1,0 +1,8 @@
+{
+  "url": "realtor.com/realestateandhomes-detail/210-nicole-dr_hurricane_wv_25526_m31175-14685",
+  "status": "blocked_robots_unavailable",
+  "failure_reason": "robots.txt inaccessible (unavailable_http_301); skipped conservatively",
+  "robots_status": "unavailable_http_301",
+  "final_url": "https://realtor.com/realestateandhomes-detail/210-nicole-dr_hurricane_wv_25526_m31175-14685",
+  "source": "restored from crawl_results.csv"
+}

@@ -1,0 +1,7 @@
+{
+  "origin": "https://whatnow.com",
+  "status": "fetched",
+  "http_status": 200,
+  "body": "User-Agent: *\nAllow: /\nAllow: /wp-admin/admin-ajax.php\nDisallow: /wp-admin/\nDisallow: */page/\nDisallow: /api/\n\nSitemap: https://whatnow.com/main-sitemap.xml\nSitemap: https://whatnow.com/sitemap-news.xml\n",
+  "fetched_at": "2026-12-24T17:58:05+00:00"
+}

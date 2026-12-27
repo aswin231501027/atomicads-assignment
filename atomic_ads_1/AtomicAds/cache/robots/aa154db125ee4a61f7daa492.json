@@ -1,0 +1,9 @@
+{
+  "origin": "https://inquirer.com",
+  "final_url": "https://www.inquirer.com:443/robots.txt",
+  "status": "fetched",
+  "http_status": 200,
+  "redirects": 1,
+  "body": "User-agent: *\nDisallow: /light/\nDisallow: /search\nDisallow: /sports/betting/\nDisallow: /wires/\nDisallow: /Preview/\nDisallow: /zzz-systest/\nDisallow: /zzz_systest/\nDisallow: */zzz-systest/\nDisallow: */zzz_systest/\nDisallow: */zzz_systest/\n\nSitemap: https://www.inquirer.com/sitemaps/48hour-news-sitemap-partner.xml\nSitemap: https://www.inquirer.com/arc/outboundfeeds/sitemap-index-2/?outputType=xml\nSitemap: https://www.inquirer.com/arc/outboundfeeds/sitemap-restaurant-page/\nSitemap: https://www.inquirer.com/arc/outboundfeeds/sitemap-author-page/",
+  "fetched_at": "2026-12-24T18:03:09+00:00"
+}

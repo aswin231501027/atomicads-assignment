@@ -1,0 +1,9 @@
+{
+  "origin": "https://expressnews.com",
+  "final_url": "https://www.expressnews.com/robots.txt",
+  "status": "fetched",
+  "http_status": 200,
+  "redirects": 1,
+  "body": "Sitemap: https://www.expressnews.com/sitemap.xml\nSitemap: https://www.expressnews.com/sitemap_news.xml\nSitemap: https://www.expressnews.com/projects/sitemap_projects.xml\nSitemap: https://www.expressnews.com/sitemap_devhub.xml\n\nUser-agent: ai2bot-dolma\nUser-agent: anthropic-ai\nUser-agent: applebot-extended\nUser-agent: bytespider\nUser-agent: ccbot\nUser-agent: claude-user\nUser-agent: claude-web\nUser-agent: claudebot\nUser-agent: cohere-ai\nUser-agent: diffbot\nUser-agent: duckassistbot\nUser-agent: friendlycrawler\nUser-agent: omgili\nUser-agent: omgilibot\nUser-agent: perplexity-user\nUser-agent: perplexitybot\nUser-agent: scrapy\nUser-agent: timpibot\nUser-agent: youbot\nUser-agent: webzio-extended\nUser-agent: kangaroo-bot\nDisallow: /\n\nUser-agent: AmazonAdBot\nAllow: /\n\nUser-agent: *\nDisallow: /api\nDisallow: /adtest\nDisallow: /business/press-releases/\nDisallow: /style/beauty/hearstmagazines/\nDisallow: /style/fashion/hearstmagazines/\nDisallow: /living/relationships/hearstmagazines/\nDisallow: /homeandgarden/home/hearstmagazines/\nDisallow: /living/wellness/hearstmagazines/\nDisallow: /search\nDisallow: /413gkwMT/",
+  "fetched_at": "2026-12-24T18:03:31+00:00"
+}

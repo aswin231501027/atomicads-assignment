@@ -1,0 +1,7 @@
+{
+  "origin": "https://jane-athome.com",
+  "status": "fetched",
+  "http_status": 200,
+  "body": "# Prevent Crawling Unnecessary Endpoints - Dynamically added by BigScoots\nUser-agent: *\nDisallow: /cdn-cgi/\nDisallow: /wp-admin/\nDisallow: /wp-json/\nDisallow: /*?s=\nDisallow: /*?attachment_id=\nDisallow: /*?add-to-cart=\nDisallow: /*&add-to-cart=\nDisallow: /*?add_to_wishlist=\nDisallow: /*&add_to_wishlist=\nDisallow: /mvscripts/",
+  "fetched_at": "2026-12-24T17:55:44+00:00"
+}

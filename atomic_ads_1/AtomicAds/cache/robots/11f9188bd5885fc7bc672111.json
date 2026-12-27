@@ -1,0 +1,9 @@
+{
+  "origin": "https://newsday.com",
+  "final_url": "https://www.newsday.com/robots.txt",
+  "status": "fetched",
+  "http_status": 200,
+  "redirects": 1,
+  "body": "# prod-robots.txt\n# ------------------------------------------------------------------------------\n# This is the PRODUCTION robots.txt file for Newsday web properties.\n# Only edit this file for changes that should affect the live, public-facing site.\n# For staging or development, see the corresponding robots.txt files in this directory.\n# ------------------------------------------------------------------------------\n\nUser-agent: *  \nDisallow: /beta/\nDisallow: /preview/\nDisallow: /iosfeeds/\nDisallow: /json/\nDisallow: /cmlink/ \nDisallow: /mobile/\nDisallow: /5819/\nDisallow: /app/\nDisallow: *?lng\nDisallow: *?view\nDisallow: /register/\n\nUser-agent: GPTBot\nDisallow: /\nUser-agent: CCBot\nDisallow: /\n\nSitemap: https://www.newsday.com/sitemap/\nSitemap: https://www.newsday.com/sitemap/news\nSitemap: https://projects.newsday.com/sitemap_index.xml\nSitemap: https://projects.newsday.com/voters-guide/sitemap.xml\nSitemap: https://projects.newsday.com/schools/sitemap.xml\nSitemap: https://projects.newsday.com/payrolls/sitemap_index.xml",
+  "fetched_at": "2026-12-24T18:03:15+00:00"
+}

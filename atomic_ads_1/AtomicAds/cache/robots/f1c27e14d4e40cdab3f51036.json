@@ -1,0 +1,9 @@
+{
+  "origin": "https://houstonchronicle.com",
+  "final_url": "https://www.houstonchronicle.com/robots.txt",
+  "status": "fetched",
+  "http_status": 200,
+  "redirects": 1,
+  "body": "Sitemap: https://www.houstonchronicle.com/sitemap.xml\nSitemap: https://www.houstonchronicle.com/sitemap_news.xml\nSitemap: https://www.houstonchronicle.com/projects/sitemap_projects.xml\nSitemap: https://www.houstonchronicle.com/sitemap_devhub.xml\nSitemap: https://www.houstonchronicle.com/video-sitemap-index.xml\n\nUser-agent: ai2bot-dolma\nUser-agent: anthropic-ai\nUser-agent: applebot-extended\nUser-agent: bytespider\nUser-agent: ccbot\nUser-agent: claude-user\nUser-agent: claude-web\nUser-agent: claudebot\nUser-agent: cohere-ai\nUser-agent: diffbot\nUser-agent: duckassistbot\nUser-agent: friendlycrawler\nUser-agent: omgili\nUser-agent: omgilibot\nUser-agent: perplexity-user\nUser-agent: perplexitybot\nUser-agent: scrapy\nUser-agent: timpibot\nUser-agent: youbot\nUser-agent: webzio-extended\nUser-agent: kangaroo-bot\nDisallow: /\n\nUser-agent: AmazonAdBot\nAllow: /\n\nUser-agent: *\nDisallow: /api\nDisallow: /adtest\nDisallow: /business/press-releases/\nDisallow: /style/beauty/hearstmagazines/\nDisallow: /style/fashion/hearstmagazines/\nDisallow: /living/relationships/hearstmagazines/\nDisallow: /homeandgarden/home/hearstmagazines/\nDisallow: /living/wellness/hearstmagazines/\nDisallow: /search\nDisallow: /413gkwMT/",
+  "fetched_at": "2026-12-24T18:03:22+00:00"
+}
